@@ -7,6 +7,11 @@ Publications are ordered reverse chronologically.
 
 \* =  Corresponding Author ; <sup>\#</sup> = Equal authorship
 
+22. **Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery**    
+![Image](https://images.squarespace-cdn.com/content/v1/63bdc0806d7fbd5344be5be2/2c56d21f-5fe6-4314-990c-2d38a01261cf/Figure2_A-SCORE_workflow.png?format=1500w)     
+Zandkarimi, B.\*; Malbon, C.; Mitra, A.; Pham, B.; Cortes, C.; Bisignano, P; **Kundu, A..\***    
+[arXiV:2612.16840](https://arxiv.org/abs/2612.16840)     
+
 21. **First-principles cumulant approach to the vibronic structure of spin defects**
 ![Image](/assets/images/pubs/prb-2026.png)
 Park, J.\*; Jin, Y.; **Kundu, A**; Sofo, J\*; Galli, G\*    
